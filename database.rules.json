@@ -1,0 +1,34 @@
+{
+  "rules": {
+    "global_weights": {
+      ".read": "auth != null",
+      ".write": false
+    },
+    "update_queue": {
+      "$uid": {
+        ".read": "auth.uid === $uid",
+        ".write": "auth.uid === $uid"
+      }
+    },
+    "farmers_training_data": {
+      "$uid": {
+        ".read": "auth.uid === $uid",
+        ".write": "auth.uid === $uid"
+      }
+    },
+    "farmers_data_meta": {
+      "$uid": {
+        ".read": "auth.uid === $uid",
+        ".write": "auth.uid === $uid"
+      }
+    },
+    "global_statistics": {
+      ".read": "auth != null",
+      ".write": false
+    },
+    "admin_users": {
+      ".read": "auth != null",
+      ".write": false
+    }
+  }
+}
